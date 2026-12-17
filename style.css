@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 16px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #20223a;
+}
+
+.container {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.22);
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    color: #5145a5;
+}
+
+.subtitle {
+    margin: 10px 0 26px;
+    text-align: center;
+    color: #707080;
+}
+
+form > label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: 700;
+}
+
+input:not([type="radio"]), select, textarea {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #d5d5e0;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #9b8cff;
+    border-color: #6756d8;
+}
+
+.gender-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 8px;
+}
+
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+button {
+    flex: 1;
+    padding: 13px;
+    border: 0;
+    border-radius: 8px;
+    background: #5145a5;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #382d83;
+}
+
+.clear-button {
+    background: #e55353;
+}
+
+.clear-button:hover {
+    background: #c93636;
+}
+
+#message {
+    min-height: 22px;
+    margin-bottom: 0;
+    text-align: center;
+    color: #168044;
+    font-weight: 700;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 24px 18px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}

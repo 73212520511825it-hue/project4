@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Student Registration Form</h1>
+        <p class="subtitle">Please fill in your details below</p>
+
+        <form id="studentForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password" required minlength="6">
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" required>
+
+            <label>Gender</label>
+            <div class="gender-options">
+                <label><input type="radio" name="gender" value="Male" required> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+
+            <label for="department">Department</label>
+            <select id="department" required>
+                <option value="">Select department</option>
+                <option>Information Technology</option>
+                <option>Computer Science</option>
+                <option>Electronics</option>
+                <option>Electrical</option>
+                <option>Mechanical</option>
+            </select>
+
+            <label for="address">Address</label>
+            <textarea id="address" rows="4" placeholder="Enter your address"></textarea>
+
+            <div class="actions">
+                <button type="submit">Register Now</button>
+                <button type="reset" class="clear-button">Clear</button>
+            </div>
+            <p id="message" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+
+    <script src="../JavaScript/script.js"></script>
+</body>
+</html>
